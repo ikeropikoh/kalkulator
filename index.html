@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="kalkulator.css"/>
+</head>
+
+<body>
+
+<div class="contaniner">
+    <p id="merkCalculator">CASINO</p>
+
+    <div class="display">
+        <p id="output">0</p>
+    </div>
+
+    <div class="first-row">
+        <button onclick="forclear()" style="width: 138px;">C</button>
+        <button onclick="perc()">%</button>
+        <button onclick="fordisplay('/')">/</button>
+    </div>
+
+    <div class="second-row">
+        <button onclick="fordisplay('7')">7</button>
+        <button onclick="fordisplay('8')">8</button>
+        <button onclick="fordisplay('9')">9</button>
+        <button onclick="fordisplay('*')">X</button>
+    </div>
+
+    <div class="third-row">
+        <button onclick="fordisplay('4')">4</button>
+        <button onclick="fordisplay('5')">5</button>
+        <button onclick="fordisplay('6')">6</button>
+        <button onclick="fordisplay('-')">-</button>
+    </div>
+
+    <div class="fourth-row">
+        <button onclick="fordisplay('1')">1</button>
+        <button onclick="fordisplay('2')">2</button>
+        <button onclick="fordisplay('3')">3</button>
+        <button onclick="fordisplay('+')">+</button>
+    </div>
+
+    <div class="fifth-row">
+        <button onclick="fordisplay('0')" style="width: 138px;">0</button>
+        <button onclick="fordisplay('.')">.</button>
+        <button onclick="solve()">=</button>
+    </div>
+</div>
+
+<!-- 🔥 SCRIPT WAJIB DI SINI -->
+<script src="kalkulator.js"></script>
+</body>
+</html>
